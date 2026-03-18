@@ -1,0 +1,7 @@
+while True:
+    name = input("Enter name (type 'stop' to exit): ")
+    
+    if name == "stop":
+        break
+    
+    print("Hello", name)
